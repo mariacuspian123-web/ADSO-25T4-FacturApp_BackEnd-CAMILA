@@ -1,0 +1,19 @@
+$kind: http-request
+url: ""
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    'name': \"cafe especial\",\r
+
+    \    'description': \"cafe molido variedad caturro presentacion 500 gramos\",\r
+
+    \    'price': 34000,\r
+
+    \    'stock': 100,\r
+
+    \    'category_id': null,\r
+
+    }"
+order: 1000

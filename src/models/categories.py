@@ -1,0 +1,16 @@
+from sqlalchemy import Column, Integer, String
+from src.models import Base
+
+
+class Categories(Base):
+    __tablename__ = "categories"
+
+    id = Column(Integer, primary_key=True)
+    name = Column(String(255), nullable=False)
+    description = Column(String(255), nullable=True)
+
+    def __repr__(self):
+        return (
+            f"<Category(id={self.id}, name={self.name},"
+            f" description={self.description})>"
+        )
